@@ -1,0 +1,41 @@
+# ---- Node.js ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ---- Environment secrets ----
+.env
+.env.local
+.env.production
+backend/.env
+
+# ---- Netlify ----
+.netlify/
+
+# ---- OS generated files ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---- VS Code ----
+.vscode/
+*.code-workspace
+
+# ---- JetBrains IDEs ----
+.idea/
+
+# ---- Logs ----
+logs/
+*.log
+
+# ---- Build output (not relevant here but future-proof) ----
+dist/
+build/
+.cache/
